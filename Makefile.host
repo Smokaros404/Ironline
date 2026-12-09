@@ -1,0 +1,27 @@
+# Desktop preview: builds the real core into a host binary, renders the
+# 400x240 top and 320x240 bottom screens, and writes PNG screenshots.
+#   make -f Makefile.host preview
+CC     ?= cc
+CFLAGS += -std=c99 -O2 -Wall -Wextra -Wno-unused-function
+CORE   := source/core
+SRC    := $(CORE)/game.c $(CORE)/map.c $(CORE)/render.c $(CORE)/ui.c $(CORE)/font.c $(CORE)/texture.c host/host_main.c
+
+preview: ironline_preview
+	mkdir -p shots/raw screenshots
+	./ironline_preview shots/raw
+	python3 tools/make_screenshots.py shots/raw screenshots
+
+ironline_preview: $(SRC) $(CORE)/*.h
+	$(CC) $(CFLAGS) -I$(CORE) $(SRC) -lm -o $@
+
+clean:
+	rm -rf ironline_preview shots screenshots
+
+.PHONY: preview clean
+
+# Relative speed check on the host CPU (not a 3DS measurement).
+bench: $(SRC:host/host_main.c=) host/bench_main.c
+	$(CC) $(CFLAGS) -I$(CORE) $(CORE)/game.c $(CORE)/map.c $(CORE)/render.c $(CORE)/ui.c $(CORE)/font.c $(CORE)/texture.c host/bench_main.c -lm -o ironline_bench
+	./ironline_bench
+
+.PHONY: bench

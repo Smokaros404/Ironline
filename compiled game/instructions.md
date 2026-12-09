@@ -1,0 +1,1 @@
+to run the game install the 2 files ironline.3dsx and ironline.smdh then on your modded Nintendo 3ds sd card on the 3ds folder make a new folder name it ironline and put the 2 files inside then on homebrew launcher finde the folder and launch it
