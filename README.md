@@ -1,6 +1,5 @@
 <img width="480" height="566" alt="06_cheat_menu_console" src="https://github.com/user-attachments/assets/e46d3148-1242-42df-aa3d-7375887290b8" /><img width="480" height="566" alt="01_spawn_console" src="https://github.com/user-attachments/assets/45765c9e-5c6b-4a63-bfac-b543db067e51" />
-<img width="480" height="566" alt="03_firing_smg_console" src="https://github.com/user-attachments/assets/9625939a-06f5-4984-8e8f-6f3b5f35b48a" /><img width="480" height="566" alt="07_cheats_firing_console" src="https://github.com/user-attachments/assets/fffc9a38-572e-41ea-a706-c7fd1e553e11" />
-
+<img width="480" height="566" alt="03_firing_smg_console" src="https://github.com/user-attachments/assets/9625939a-06f5-4984-8e8f-6f3b5f35b48a" />
 
 # Iron Line: a dual-screen 3DS shooter
 
