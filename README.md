@@ -1,3 +1,25 @@
+<img width="400" height="240" alt="07_cheats_firing_top" src="https://github.com/user-attachments/assets/c7e3ea17-afd6-4169-80bf-f89cc001f103" />
+<img width="480" height="566" alt="07_cheats_firing_console" src="https://github.com/user-attachments/assets/193616db-edda-41d9-9850-ca7a743ddea5" />
+<img width="320" height="240" alt="07_cheats_firing_bottom" src="https://github.com/user-attachments/assets/5d7e731a-19eb-4a48-a2da-ef565fbb0323" />
+<img width="400" height="240" alt="06_cheat_menu_top" src="https://github.com/user-attachments/assets/59824501-f6d7-479f-a68f-8721e777a662" />
+<img width="480" height="566" alt="06_cheat_menu_console" src="https://github.com/user-attachments/assets/482de47e-a856-4abf-ab00-cd6bea24503e" />
+<img width="320" height="240" alt="06_cheat_menu_bottom" src="https://github.com/user-attachments/assets/ac3aa2b1-0ba4-4ae4-b55f-a516910b4789" />
+<img width="400" height="240" alt="05_inventory_rifle_top" src="https://github.com/user-attachments/assets/c7ca633b-030f-4ef0-9237-fca568bff8ef" />
+<img width="480" height="566" alt="05_inventory_rifle_console" src="https://github.com/user-attachments/assets/ea0220b9-b1e9-4b5e-b1a4-2b578eb5f042" />
+<img width="320" height="240" alt="05_inventory_rifle_bottom" src="https://github.com/user-attachments/assets/1ef9c440-9907-4747-a8e4-7de9c2e9fb7b" />
+<img width="400" height="240" alt="04_minimap_radar_top" src="https://github.com/user-attachments/assets/23a9b4af-cc06-428b-8012-e82dd2e7dd12" />
+<img width="480" height="566" alt="04_minimap_radar_console" src="https://github.com/user-attachments/assets/c1c55f7a-faee-4c4f-8496-3cfbeb097ae5" />
+<img width="320" height="240" alt="04_minimap_radar_bottom" src="https://github.com/user-attachments/assets/afdd3b57-4525-4413-a88d-cc6ad8ef5ad9" />
+<img width="400" height="240" alt="03_firing_smg_top" src="https://github.com/user-attachments/assets/dfc44e83-b76e-49ea-8a4f-da5a1189b896" />
+<img width="480" height="566" alt="03_firing_smg_console" src="https://github.com/user-attachments/assets/4630b5da-3fc6-43ea-ab11-b3a7d63caadf" />
+<img width="320" height="240" alt="03_firing_smg_bottom" src="https://github.com/user-attachments/assets/342eb074-4f09-480d-8ac6-6b51bc8f8eac" />
+<img width="400" height="240" alt="02_stylus_look_top" src="https://github.com/user-attachments/assets/806bdb18-e38e-4afb-be10-c2807d2cf9be" />
+<img width="480" height="566" alt="02_stylus_look_console" src="https://github.com/user-attachments/assets/baf9d269-c63b-4028-8b4f-fb1280893ac1" />
+<img width="320" height="240" alt="02_stylus_look_bottom" src="https://github.com/user-attachments/assets/491a6e52-da42-4e89-ba95-e2f282905890" />
+<img width="400" height="240" alt="01_spawn_top" src="https://github.com/user-attachments/assets/2de29b08-b77a-4cf4-a2fb-d7449f3a6a0d" />
+<img width="480" height="566" alt="01_spawn_console" src="https://github.com/user-attachments/assets/cc09fcc7-2e57-443d-835b-2baa96bb0748" />
+<img width="320" height="240" alt="01_spawn_bottom" src="https://github.com/user-attachments/assets/d04c8901-18e8-45a9-890b-1d9512c96b29" />
+<img width="480" height="566" alt="07_cheats_firing_console" src="https://github.com/user-attachments/assets/e5c94dc8-2339-43fb-88a1-d0ced3435711" />
 # Iron Line: a dual-screen 3DS shooter
 
 An original first-person skirmish shooter for the Nintendo 3DS, built in the spirit of AssaultCube. It contains none of AssaultCube's code, textures or models. Everything is written from scratch, and every texture is generated in code at start-up.
